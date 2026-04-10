@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "WebSearch",
+      "WebFetch(domain:help.blotato.com)",
+      "WebFetch(domain:api.apify.com)",
+      "WebFetch(domain:backend.blotato.com)"
+    ]
+  }
+}

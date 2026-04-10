@@ -1,0 +1,155 @@
+# Research Reference — Peter's Niche
+
+## Who Peter Is
+
+Peter Balderrabano is a young teenage entrepreneur who built a window and pressure washing business from scratch and is transitioning into B2B social media consulting — helping other young entrepreneurs scale using technology, CRMs, automation, and online marketing.
+
+His content sits at the intersection of:
+- **Blue-collar hustle** — unglamorous work ethic, real results
+- **Smart scaling** — using tech and systems to grow faster
+- **Young entrepreneur journey** — relatable, in-progress, not "I made it" content
+
+**Expert positioning:** Young teenage entrepreneur — authority in sales, service business, and entrepreneurship. Speaks to young busy people building something real.
+
+---
+
+## Apify Instagram Scraper
+
+**Actor ID:** `shu8hvrXbJbY3Eb9W`
+**API Key env var:** `APIFY_API_KEY`
+
+**Run a scrape:**
+```
+POST https://api.apify.com/v2/acts/shu8hvrXbJbY3Eb9W/runs?token={APIFY_API_KEY}
+Content-Type: application/json
+
+{
+  "directUrls": ["https://www.instagram.com/{username}/"],
+  "resultsType": "posts",
+  "resultsLimit": 50
+}
+```
+
+**Poll until status = SUCCEEDED:**
+```
+GET https://api.apify.com/v2/actor-runs/{runId}?token={APIFY_API_KEY}
+```
+
+**Get results:**
+```
+GET https://api.apify.com/v2/datasets/{datasetId}/items?token={APIFY_API_KEY}
+```
+
+**Key fields returned:** `caption`, `likesCount`, `commentsCount`, `videoViewCount`, `url`, `timestamp`, `hashtags`, `type`
+
+**IMPORTANT:** Use at full capacity. If free tier limit hit → stop immediately and alert Peter.
+
+---
+
+## Priority Accounts (scrape these first)
+
+| Account | Instagram URL | Priority |
+|---------|--------------|----------|
+| BrandLaunch | https://www.instagram.com/personalbrandlaunch/ | HIGHEST — study deeply |
+| Peter (own account) | https://www.instagram.com/peter.mp4/ | For Agent 4 analytics |
+| nate.windows | https://www.instagram.com/nate.windows/ | Service business reference |
+| austinh2obros | https://www.instagram.com/austinh2obros/ | Service business reference |
+| danielg | https://www.instagram.com/danielg/ | Entrepreneur reference |
+| hormozi | https://www.instagram.com/hormozi/ | Sales/business reference |
+
+_(More accounts to be added by Peter)_
+
+**Do NOT begin research until Peter says to start.**
+
+---
+
+## Research Niche
+
+**Primary:** Sales and service-based business
+**Secondary:** Young entrepreneur personal brand building, blue-collar to business owner
+
+**Content focus:**
+- Real insights and valuable information (not surface level)
+- What actually works for young entrepreneurs
+- Sales tactics for service businesses
+- Using tech, CRMs, automation to scale
+- Personal brand building strategies
+
+---
+
+## URL References
+
+Before each research session, check `url-references.md` in project root.
+- Study any URLs Peter has added
+- If Peter added notes explaining what he likes — lock in that style, pacing, and format
+- Let these shape topic angles and hook styles
+
+---
+
+## Virality Signals (what to look for in scraped data)
+
+**High-performing signals:**
+- `videoViewCount` significantly higher than account follower count
+- High `commentsCount` to `likesCount` ratio (emotional resonance)
+- Comments containing: "needed this", "this is me", "sharing this" (identity resonance)
+
+**Hook patterns that work in this niche:**
+- Contrast: "I wash windows for a living. I also make more than most people with degrees."
+- Surprising number: "I scaled my service business to $X with one tool most ignore."
+- Identity challenge: "Nobody told me this when I started."
+- Action: "Stop doing [common thing]. Do this instead."
+- Story opener: "One year ago I was [situation]. Today [result]."
+
+**Formats that perform:**
+- Before/after transformation
+- "One thing I wish I knew" tips
+- Myth busting
+- Tool/system reveals
+- Day-in-the-life hustle content
+
+---
+
+## Ideal Reels Length
+
+Based on daily series research: **45-60 seconds** (~100-150 words spoken)
+- Hook lands in first 2 seconds
+- One idea per video — never stack multiple tips
+- CTA creates curiosity for the next post
+
+---
+
+## Saturday Topic Presentation Format
+
+```markdown
+# Weekly Research Report — [Date]
+
+## Trend Summary
+[3-5 bullet points on what performed best in the niche this week]
+
+## Top Performing Content Observed
+[2-3 specific examples with engagement numbers]
+
+## Recommended Topics for Next Week
+
+### Bottom of Funnel (Expert Positioning)
+1. **[Topic Title]** — [Funnel: BOF]
+   Hook: "[first line]"
+   Angle: [value delivered]
+   Key insights: [bullet points of substance Agent 1 will package]
+   Source: [account reference]
+   Status: PENDING
+
+[...up to 14 BOF topics]
+
+### Top of Funnel (Viral/Relatable)
+15. **[Topic Title]** — [Funnel: TOF]
+    Hook: "[first line]"
+    Angle: [viral angle]
+    Source: [URL reference Peter provided or account reference]
+    Status: PENDING
+
+[...up to 7 TOF topics]
+
+---
+_Peter: reply with the numbers you want to keep (e.g. "keep 1, 3, 5, 8, 12")_
+```
