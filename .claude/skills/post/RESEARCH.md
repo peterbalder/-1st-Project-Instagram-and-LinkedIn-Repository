@@ -63,17 +63,27 @@ _(More accounts to be added by Peter)_
 
 ---
 
-## Research Niche
+## Niche Hierarchy
 
-**Primary:** Sales and service-based business
-**Secondary:** Young entrepreneur personal brand building, blue-collar to business owner
+**Primary niches — ALWAYS research and write about these:**
+- Window washing / pressure washing business
+- Sales
+- Door-to-door (D2D) sales
+
+**Sub-niches — use OCCASIONALLY, only when connection to primary niche is natural and strong:**
+- Self-improvement
+- Faith
+- Young entrepreneurship
+- College life
+
+Never force sub-niches. If a sub-niche topic requires stretching to connect to Peter's primary expertise, skip it and find a primary niche topic instead.
 
 **Content focus:**
 - Real insights and valuable information (not surface level)
-- What actually works for young entrepreneurs
-- Sales tactics for service businesses
-- Using tech, CRMs, automation to scale
-- Personal brand building strategies
+- What actually works for young entrepreneurs in sales and service businesses
+- D2D sales tactics, scripts, objection handling, closing techniques
+- Building and scaling a window washing or pressure washing business
+- Personal brand building for young entrepreneurs
 
 ---
 
