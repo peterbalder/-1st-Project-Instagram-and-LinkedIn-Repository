@@ -4,9 +4,21 @@
       "Skill(update-config)",
       "Skill(update-config:*)",
       "WebSearch",
-      "WebFetch(domain:help.blotato.com)",
-      "WebFetch(domain:api.apify.com)",
-      "WebFetch(domain:backend.blotato.com)"
+      "WebFetch",
+      "Bash(curl:*)",
+      "Bash(for:*)",
+      "Bash(grep:*)",
+      "Bash(head:*)",
+      "Bash(where:*)",
+      "Bash(git:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(git config:*)",
+      "Bash(git remote:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
     ]
   }
 }
