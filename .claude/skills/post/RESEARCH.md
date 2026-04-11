@@ -46,20 +46,39 @@ GET https://api.apify.com/v2/datasets/{datasetId}/items?token={APIFY_API_KEY}
 
 ---
 
-## Priority Accounts (scrape these first)
+## Priority Accounts — Roles and Usage
 
-| Account | Instagram URL | Priority |
-|---------|--------------|----------|
-| BrandLaunch | https://www.instagram.com/personalbrandlaunch/ | HIGHEST — study deeply |
-| Peter (own account) | https://www.instagram.com/peter.mp4/ | For Agent 4 analytics |
-| nate.windows | https://www.instagram.com/nate.windows/ | Service business reference |
-| austinh2obros | https://www.instagram.com/austinh2obros/ | Service business reference |
-| danielg | https://www.instagram.com/danielg/ | Entrepreneur reference |
-| hormozi | https://www.instagram.com/hormozi/ | Sales/business reference |
+### Window Washing Niche — BOF Topic Research
+**@austinh2obros** → https://www.instagram.com/austinh2obros/
+**@nate.windows** → https://www.instagram.com/nate.windows/
+- Use for: finding BOF topic ideas and information gaps in the window washing niche
+- Look for: what questions audiences ask in comments, what content gets most saves, what information Peter can deliver as the expert
+- Scrape limit: 50 posts each
 
-_(More accounts to be added by Peter)_
+### Sales and Door-to-Door — BOF Substance and Tips
+**@danielg** → https://www.instagram.com/danielg/
+**@joeyjetttt** → https://www.instagram.com/joeyjetttt/
+- Use for: real tactical sales and D2D content — objection handling, closing techniques, scripts, mindset, tips
+- Extract: the actual substance and insights that become the body of Peter's BOF sales scripts
+- Scrape limit: 50 posts each
 
-**Do NOT begin research until Peter says to start.**
+### Business Philosophy and Scaling
+**@hormozi** → https://www.instagram.com/hormozi/
+- Use for: business philosophy, systems, scaling advice, entrepreneurship angles
+- Extract: how to think about growing a service business, building systems, broader expert positioning angles
+- Scrape limit: 30 posts
+
+### Virality and Personal Brand — Format and Hook Strategy
+**@personalbrandlaunch** → https://www.instagram.com/personalbrandlaunch/
+- Use for: HOW to package content — formats, hooks, structures that go viral
+- HIGHEST WEIGHT: her approach directly shapes how Agent packages Peters content
+- Extract: hook patterns, video formats, caption structures, CTA styles that perform
+- Scrape limit: 50 posts
+
+### Peter's Own Account — Analytics Only
+**@peter.mp4** → https://www.instagram.com/peter.mp4/
+- Use for: Agent 4 analytics only — pull Peter's real post performance data
+- Do NOT use for topic or content research
 
 ---
 
